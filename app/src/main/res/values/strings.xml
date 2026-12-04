@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LabCamera Modes</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="mode_title">Режим обработки</string>
+    <string name="mode_bw">Ч/Б</string>
+    <string name="mode_blur">Блюр</string>
+    <string name="mode_hint">Фильтр применится сразу после съёмки</string>
+    <string name="photo_desc">Снимок</string>
+</resources>
